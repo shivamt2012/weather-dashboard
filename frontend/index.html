@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Weather Dashboard</title>
+</head>
+<body>
+  <div id="auth-container">
+    <button id="signin">Sign in</button>
+    <button id="signout" style="display: none;">Sign out</button>
+  </div>
+
+  <div id="app" style="display: none;">
+    <h1>Weather Dashboard</h1>
+    <input id="city" placeholder="Enter city" />
+    <button id="get-weather">Get Weather</button>
+    <div id="output"></div>
+  </div>
+
+  <!-- Azure AD B2C / MSAL JS -->
+  <script src="https://alcdn.msauth.net/browser/2.38.0/js/msal-browser.min.js"></script>
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

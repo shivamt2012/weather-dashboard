@@ -1,0 +1,16 @@
+{
+  "name": "weather-api",
+  "version": "1.0.0",
+  "description": "",
+  "main": "weather/index.js",
+  "scripts": {
+    "start": "func start",
+    "test": "echo \"No test specified\" && exit 0"
+  },
+  "dependencies": {
+    "@azure/functions": "^3.0.0"
+  },
+  "devDependencies": {
+    "azure-functions-core-tools": "*"
+  }
+}
